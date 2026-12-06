@@ -1,4 +1,16 @@
 # Intelligent Financial Fraud Detection and Explainable Anomaly Analysis
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+**[Open Fraud Detection System](https://intelligent-fraud-analysis.streamlit.app/)**
+
+The application allows users to:
+- Upload transaction CSV files.
+- Analyse transactions using three machine learning models.
+- Identify potentially fraudulent transactions and unusual patterns.
+- Compare model predictions.
+- Filter and download analysis results.
 
 ## 1. Project Overview
 
